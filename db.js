@@ -9,6 +9,9 @@ const connectDB = async () => {
         process.exit(1);
     }
 };
+
+
+
 try{
 	await.moongose.connect(process.env.mongodb_key)
 	console.log()
